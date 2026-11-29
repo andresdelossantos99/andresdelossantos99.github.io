@@ -6,15 +6,6 @@ SPA estática, mobile-first, con HTML semántico, CSS y JavaScript vanilla. No h
 
 Abrí `index.html` directamente en tu navegador o serví la carpeta con un servidor HTTP local (por ejemplo, `python -m http.server 8000` si tenés Python instalado). La navegación principal y el contenido funcionan sin JavaScript.
 
-## Publicar en GitHub Pages
-
-1. Creá o elegí el repositorio público `andresdelossantos99.github.io`.
-2. Subí **el contenido de esta carpeta**, con `index.html` y `.nojekyll` en la raíz, a la rama `main`.
-3. En Settings → Pages, elegí **Deploy from a branch** y seleccioná `main` y `/(root)`.
-4. Guardá y esperá que GitHub Pages termine el despliegue. La URL esperada es `https://andresdelossantos99.github.io/`.
-
-Si usás otro nombre de repositorio, los recursos relativos y anclas funcionarán igualmente; cambiá las URLs absolutas de canonical, Open Graph, Twitter, JSON-LD, robots.txt y sitemap.xml al dominio/ruta final. No se ha publicado el sitio.
-
 ## Personalización
 
 - **index.html:** historias, enlaces, metadatos SEO, navegación y referencias a recursos.
