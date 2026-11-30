@@ -1,5 +1,4 @@
-/* Each avatar is a single visual div. The eight frames are stored in a
-   local 4 × 2 sprite sheet, maintaining the original illustration. */
+/* Static portraits shared by the navigation cards and story sections. */
 .avatar-art {
   width: 100%;
   aspect-ratio: 9 / 16;
@@ -9,27 +8,6 @@
   background-position: center;
   background-size: cover;
 }
-.musician { --still: url('../assets/avatars/musician-still.webp'); --frames: url('../assets/avatars/musician-frames.webp'); }
-.developer { --still: url('../assets/avatars/developer-still.webp'); --frames: url('../assets/avatars/developer-frames.webp'); }
-.technician { --still: url('../assets/avatars/technician-still.webp'); --frames: url('../assets/avatars/technician-frames.webp'); }
-@media (prefers-reduced-motion: no-preference) {
-  :root[data-motion="on"] .avatar-art {
-    background-image: var(--frames);
-    background-size: 400% 200%;
-    background-position: 0 0;
-    animation: avatar-frames 1.8s step-end infinite;
-  }
-  :root[data-motion="on"] .developer .avatar-art { animation-delay: -.35s; }
-  :root[data-motion="on"] .technician .avatar-art { animation-delay: -.7s; }
-}
-@keyframes avatar-frames {
-  0% { background-position: 0% 0%; }
-  12.5% { background-position: 33.333333% 0%; }
-  25% { background-position: 66.666667% 0%; }
-  37.5% { background-position: 100% 0%; }
-  50% { background-position: 0% 100%; }
-  62.5% { background-position: 33.333333% 100%; }
-  75% { background-position: 66.666667% 100%; }
-  87.5% { background-position: 100% 100%; }
-  100% { background-position: 0% 0%; }
-}
+.musician { --still: url('../assets/avatars/musician-still.webp'); }
+.developer { --still: url('../assets/avatars/developer-still.webp'); }
+.technician { --still: url('../assets/avatars/technician-still.webp'); }

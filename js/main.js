@@ -1,13 +1,12 @@
-// A theme preference, motion control and optional active-section navigation.
+// Theme preference and active-section navigation.
 const root = document.documentElement;
 const themeToggle = document.querySelector('#theme-toggle');
-const motionToggle = document.querySelector('#motion-toggle');
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const systemTheme = matchMedia('(prefers-color-scheme: dark)');
 const savedTheme = () => { try { return localStorage.getItem('theme'); } catch { return null; } };
 function setTheme(theme) {
   root.dataset.theme = theme;
-  themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro');
+  const english = root.lang === 'en';
+  themeToggle.setAttribute('aria-label', theme === 'dark' ? (english ? 'Use light theme' : 'Activar tema claro') : (english ? 'Use dark theme' : 'Activar tema oscuro'));
   themeToggle.title = themeToggle.getAttribute('aria-label');
   document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#121a17' : '#f1ece4';
 }
@@ -18,16 +17,6 @@ themeToggle.addEventListener('click', () => {
   try { localStorage.setItem('theme', root.dataset.theme); } catch {}
 });
 systemTheme.addEventListener('change', event => { if (!savedTheme()) setTheme(event.matches ? 'dark' : 'light'); });
-
-function setMotion(on) {
-  root.dataset.motion = on ? 'on' : 'off';
-  motionToggle.setAttribute('aria-label', on ? 'Pausar animaciones' : 'Activar animaciones');
-  motionToggle.textContent = on ? 'Ⅱ Pausar' : '▷ Animar';
-}
-setMotion(!reducedMotion.matches);
-motionToggle.hidden = reducedMotion.matches;
-motionToggle.addEventListener('click', () => setMotion(root.dataset.motion !== 'on'));
-reducedMotion.addEventListener('change', event => { setMotion(!event.matches); motionToggle.hidden = event.matches; });
 
 const links = [...document.querySelectorAll('.bottom-nav a:not(.step-nav)')];
 const sections = links.map(link => document.querySelector(link.hash));
@@ -49,3 +38,27 @@ function updateNavigation() {
 addEventListener('scroll', updateNavigation, { passive: true });
 addEventListener('resize', updateNavigation);
 updateNavigation();
+
+const hireButtons = document.querySelector('.hire-buttons');
+const hireYes = document.querySelector('#hire-yes');
+const hireNo = document.querySelector('#hire-no');
+const hireMessage = document.querySelector('#hire-message');
+const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+hireNo.hidden = false;
+function resetHirePosition() {
+  hireYes.style.removeProperty('--yes-offset');
+}
+hireButtons.addEventListener('pointermove', event => {
+  if (!finePointer.matches || event.pointerType !== 'mouse') return;
+  const rect = hireNo.getBoundingClientRect();
+  const near = event.clientX >= rect.left - 20 && event.clientX <= rect.right + 20 && event.clientY >= rect.top - 20 && event.clientY <= rect.bottom + 20;
+  if (near) hireYes.style.setProperty('--yes-offset', `${hireNo.offsetLeft - hireYes.offsetLeft}px`);
+});
+hireButtons.addEventListener('pointerleave', resetHirePosition);
+hireButtons.addEventListener('focusin', resetHirePosition);
+addEventListener('resize', resetHirePosition);
+finePointer.addEventListener('change', resetHirePosition);
+hireNo.addEventListener('click', () => {
+  hireButtons.classList.add('is-teasing');
+  hireMessage.textContent = root.lang === 'en' ? 'Are you sure? I make great mate 🧉' : '¿Seguro? Mirá que preparo buenos mates 🧉';
+});

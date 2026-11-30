@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="./css/styles.css">
   <link rel="stylesheet" href="./css/avatars.css">
   <script src="./js/main.js" defer></script>
+  <script src="./js/language.js" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Andrés de los Santos","url":"https://andresdelossantos99.github.io/","jobTitle":"Desarrollador Full Stack y Teaching Assistant","sameAs":["https://www.linkedin.com/in/andres-de-los-santos-48382a349/","https://github.com/andresdelossantos99"]}
   </script>
@@ -41,6 +42,7 @@
       </a>
       <a class="cv-link" href="./assets/cv/CV_Andres_de_los_Santos_Dev.pdf" download><span aria-hidden="true">↓</span> CV <span class="desktop-only">PDF</span></a>
       <button id="theme-toggle" class="icon-button theme-button" type="button" aria-label="Cambiar tema" title="Cambiar tema" hidden><span class="sun" aria-hidden="true">☀</span><span class="moon" aria-hidden="true">☾</span></button>
+      <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to English" hidden><span lang="es">ES</span><span aria-hidden="true"> / </span><span lang="en">EN</span></button>
     </div>
   </header>
   <main id="contenido">
@@ -52,7 +54,6 @@
       </div>
       <div class="gallery-heading">
         <p id="gallery-label" class="eyebrow">Elegí una faceta <span class="swipe-hint"> · Deslizá →</span></p>
-        <button id="motion-toggle" class="quiet-button" type="button" aria-label="Pausar animaciones" hidden>Ⅱ Pausar</button>
       </div>
       <ul class="avatar-gallery" aria-labelledby="gallery-label" tabindex="0">
         <li>
@@ -62,15 +63,15 @@
           </a>
         </li>
         <li>
-          <a class="avatar-card developer" href="#desarrollo">
+          <a class="avatar-card technician" href="#tecnico">
             <div class="avatar-art" aria-hidden="true"></div>
-            <div class="card-caption"><span><small>02 / DESARROLLO</small><strong>Dev</strong></span><span class="card-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-caption"><span><small>02 / REPARACIONES</small><strong>Técnico</strong></span><span class="card-arrow" aria-hidden="true">↗</span></div>
           </a>
         </li>
         <li>
-          <a class="avatar-card technician" href="#tecnico">
+          <a class="avatar-card developer" href="#desarrollo">
             <div class="avatar-art" aria-hidden="true"></div>
-            <div class="card-caption"><span><small>03 / REPARACIONES</small><strong>Técnico</strong></span><span class="card-arrow" aria-hidden="true">↗</span></div>
+            <div class="card-caption"><span><small>03 / DESARROLLO</small><strong>Dev</strong></span><span class="card-arrow" aria-hidden="true">↗</span></div>
           </a>
         </li>
       </ul>
@@ -82,27 +83,50 @@
           <p class="eyebrow"><span class="section-marker"></span> 01 / Música</p>
           <h2 id="musica-title">Mi camino en la <em>música.</em></h2>
           <p class="story-deck">Guitarra, piano, composición y las personas que me acompañaron.</p>
-          <img class="story-art" src="./assets/avatars/musician-still.webp" alt="Andrés tocando la guitarra eléctrica en un balcón frente al mar." loading="lazy" width="432" height="768">
+          <img class="story-art" src="./assets/avatars/musician-still.webp" alt="Andrés tocando teclados y sintetizadores en su estudio." loading="lazy" width="864" height="1536">
         </div>
         <div class="story-copy">
           <p class="lead">Mi camino en la música empezó en 1999, a los 8 años. Estudié guitarra clásica leyendo partituras durante cuatro años consecutivos.</p>
           <p>Después hice el ciclo básico de la carrera de Música en la EEM N.º 500, donde conocí al pianista Carlos Cerizola Jensen, quien me llevó a dar mis primeros pasos en las teclas. También conocí al flautista y guitarrista Diego Carrascal y a otrxs grandes músicxs y formadores de la Costa Atlántica.</p>
-          <p>En ese período fundamos con mi hermano Felipe de los Santos <a href="https://www.youtube.com/watch?v=vhbysT8rzSc" target="_blank" rel="noopener noreferrer">Mediapila<span class="external-mark" aria-hidden="true">↗</span></a>, una banda emergente de punk geselino, irreverente, crítica y con compromiso social.</p>
+          <p>En ese período fundamos con mi hermano Felipe de los Santos Mediapila, una banda emergente de punk geselino, irreverente, crítica y con compromiso social.</p>
           <p>A los 18 años ingresé a la Facultad de Bellas Artes de la UNLP, donde cursé tres años de la Licenciatura en Música, orientación Composición. Ahí aprendí gran parte de lo que sé de acústica, composición y a tocar el piano.</p>
           <p>Después hice un curso de reparación y mantenimiento de guitarras y bajos, y otro de grabación y producción musical con Ableton.</p>
           <p>A los 20 años di clases de música durante un año en escuelas públicas de Villa Gesell: la Escuela Secundaria N.º 4, la escuela primaria de verano, las Escuelas Primarias N.º 3 y N.º 6 y la EEM N.º 1 (secundaria), entre otras. También di clases en dos ocasiones en colonias de verano.</p>
-          <p>En esa época formé parte de <a href="https://open.spotify.com/intl-es/artist/0hRCRJFmrmN18lcUwKrSRM" target="_blank" rel="noopener noreferrer">Tamarisco<span class="external-mark" aria-hidden="true">↗</span></a> Reggae y <a href="https://open.spotify.com/intl-es/album/7Id3cq9jv6ePectSj6Py8g" target="_blank" rel="noopener noreferrer">Planalto<span class="external-mark" aria-hidden="true">↗</span></a> Reggae, tocando teclados y sintetizadores durante un año en las dos bandas a la vez. Un agradecimiento especial a Miguel Ángel Pereyra, gran músico y amigo de Villa Gesell.</p>
-          <a class="next-link" href="#desarrollo">Siguiente historia: desarrollo <span aria-hidden="true">↘</span></a>
+          <p>En esa época formé parte de Tamarisco Reggae y Planalto Reggae, tocando teclados y sintetizadores durante un año en las dos bandas a la vez.</p>
+          <div class="story-actions">
+            <a class="action-link" href="https://www.youtube.com/watch?v=vhbysT8rzSc" target="_blank" rel="noopener noreferrer">Mediapila <span aria-hidden="true">↗</span><small>YouTube</small></a>
+            <a class="action-link" href="https://open.spotify.com/intl-es/artist/0hRCRJFmrmN18lcUwKrSRM" target="_blank" rel="noopener noreferrer">Tamarisco <span aria-hidden="true">↗</span><small>Spotify</small></a>
+            <a class="action-link" href="https://open.spotify.com/intl-es/album/7Id3cq9jv6ePectSj6Py8g" target="_blank" rel="noopener noreferrer">Planalto <span aria-hidden="true">↗</span><small>Spotify</small></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="story-section tech-story" id="tecnico" aria-labelledby="tech-title">
+      <div class="section-shell story-layout">
+        <div class="story-heading">
+          <p class="eyebrow"><span class="section-marker"></span> 02 / Servicio técnico</p>
+          <h2 id="tech-title">Entender cómo funcionan <em>las cosas.</em></h2>
+          <p class="story-deck">Curiosidad, herramientas y el gusto por reparar.</p>
+          <img class="story-art" src="./assets/avatars/technician-still.webp" alt="Andrés reparando un teléfono en un banco de trabajo iluminado." loading="lazy" width="864" height="1536">
+        </div>
+        <div class="story-copy">
+          <p class="lead">Mi camino como técnico reparador de PCs, teléfonos y tablets comenzó dentro de ROOTS, la cooperativa donde trabajo actualmente.</p>
+          <p>Con el apoyo y las herramientas de la cooperativa, me formé en reparación de teléfonos y PCs, y complementé esos conocimientos con un curso de Excel avanzado.</p>
+          <p>La práctica y los fundamentos de electricidad me permitieron desarrollar un enfoque de trabajo basado en la investigación, el diagnóstico y la resolución de problemas técnicos.</p>
+          <p>Actualmente llevo adelante DLS Servicio Técnico, mi emprendimiento de reparación de PCs, teléfonos y tablets. Continúo capacitándome para ampliar mis conocimientos y mejorar cada intervención.</p>
+          <div class="story-actions">
+            <a class="action-link" href="https://www.instagram.com/dls.serviciotecnico/" target="_blank" rel="noopener noreferrer">DLS Servicio Técnico <span aria-hidden="true">↗</span><small>Instagram</small></a>
+          </div>
         </div>
       </div>
     </section>
     <section class="story-section dev-story" id="desarrollo" aria-labelledby="dev-title">
       <div class="section-shell story-layout">
         <div class="story-heading">
-          <p class="eyebrow"><span class="section-marker"></span> 02 / Desarrollo</p>
+          <p class="eyebrow"><span class="section-marker"></span> 03 / Desarrollo</p>
           <h2 id="dev-title">Mi camino como <em>dev.</em></h2>
           <p class="story-deck">Aprender, programar y compartir lo aprendido.</p>
-          <img class="story-art" src="./assets/avatars/developer-still.webp" alt="Andrés trabajando en su computadora en un patio, con mate, termo y parrilla." loading="lazy" width="432" height="768">
+          <img class="story-art" src="./assets/avatars/developer-still.webp" alt="Andrés programando frente a dos monitores, con auriculares y mate." loading="lazy" width="864" height="1536">
         </div>
         <div class="story-copy">
           <p class="lead">Comencé mi camino como dev en febrero de 2025, después de una gran charla con Robert, un amigo programador.</p>
@@ -113,36 +137,50 @@
             <a class="action-link" href="https://portfolio-qm9g.vercel.app/" target="_blank" rel="noopener noreferrer">Mi portfolio dev <span aria-hidden="true">↗</span><small>En desarrollo</small></a>
             <a class="action-link" href="./assets/cv/CV_Andres_de_los_Santos_Dev.pdf" download>Descargar mi CV <span aria-hidden="true">↓</span><small>PDF · Noviembre 2026</small></a>
           </div>
-          <a class="next-link" href="#tecnico">Siguiente historia: servicio técnico <span aria-hidden="true">↘</span></a>
         </div>
       </div>
     </section>
-    <section class="story-section tech-story" id="tecnico" aria-labelledby="tech-title">
+    <section class="story-section about-story" id="sobre-mi" aria-labelledby="about-title">
       <div class="section-shell story-layout">
         <div class="story-heading">
-          <p class="eyebrow"><span class="section-marker"></span> 03 / Servicio técnico</p>
-          <h2 id="tech-title">Entender cómo funcionan <em>las cosas.</em></h2>
-          <p class="story-deck">Curiosidad, herramientas y el gusto por reparar.</p>
-          <img class="story-art" src="./assets/avatars/technician-still.webp" alt="Andrés reparando un teléfono en un banco de trabajo iluminado." loading="lazy" width="432" height="768">
+          <p class="eyebrow"><span class="section-marker"></span> Más allá del trabajo</p>
+          <h2 id="about-title">Saber más <em>sobre mí.</em></h2>
+          <figure class="family-photo">
+            <img src="./assets/avatars/3.jpeg" alt="Andrés, Carla y su hija Ámbar compartiendo una tarde en el parque." loading="lazy" width="1125" height="2000">
+            <figcaption>Con Carla y Ámbar.</figcaption>
+          </figure>
         </div>
         <div class="story-copy">
-          <p class="lead">Mi camino como técnico reparador de PCs, teléfonos y tablets comenzó dentro de ROOTS, la cooperativa donde trabajo actualmente.</p>
-          <p>Tomé la decisión de aprovechar el tiempo y las herramientas que la coope me dio para aprender algo nuevo. Hice un curso de reparación de teléfonos, otro de reparación de PCs y, además, uno de Excel avanzado.</p>
-          <p>Arreglé todo tipo de cosas. Usando los fundamentos de electricidad, aprendí a investigar y a entender cómo funcionan las cosas.</p>
-          <p>Ahora, con la ayuda de la IA y los conocimientos previos, siento que casi no tengo límites a la hora de aprender y resolver problemas. Hace poco arreglé un lavarropas, procesadoras, un cochecito de bebé, cocinas, hice trabajos de plomería y más.</p>
-          <p>En este momento tengo mi emprendimiento, <a href="https://www.instagram.com/dls.serviciotecnico?utm_source=qr&amp;knvt=MTJiZG1raDk3N2FsdA==" target="_blank" rel="noopener noreferrer">DLS Servicio Técnico<span class="external-mark" aria-hidden="true">↗</span></a>.</p>
-          <a class="next-link" href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a>
+          <p class="lead">Además de la música, las herramientas y el código, hay una parte de mi vida que quiero compartir. Con Carla formamos una familia y somos padres de Ámbar, nuestra hija de un año.</p>
+          <p>También me gusta escribir y compartir lo que hago. Estos espacios cuentan un poco más de mí, de mis intereses y de mi recorrido.</p>
+          <div class="story-actions">
+            <a class="action-link" href="https://elmundoestadominadoporlasimagenes.blogspot.com/search?updated-max=2015-12-28T20:33:00-08:00&amp;max-results=7" target="_blank" rel="noopener noreferrer">Mis escritos <span aria-hidden="true">↗</span><small>Blog</small></a>
+            <a class="action-link" href="https://www.instagram.com/andyfromthesaints?bqrl=MWwybHk3b2dmZ3J4aw==" target="_blank" rel="noopener noreferrer">Mi Instagram <span aria-hidden="true">↗</span><small>Personal</small></a>
+            <a class="action-link" href="https://www.youtube.com/@andresdelossantos7036/videos" target="_blank" rel="noopener noreferrer">Mi canal de YouTube <span aria-hidden="true">↗</span><small>Videos</small></a>
+          </div>
         </div>
       </div>
     </section>
   </main>
-  <footer class="site-footer section-shell"><p>Andrés de los Santos <span>·</span> Argentina</p><a href="#inicio">Volver arriba ↑</a></footer>
+  <footer class="section-shell">
+    <section class="hire-section" aria-labelledby="hire-title">
+      <h2 id="hire-title">Te gustaría contratarme?</h2>
+      <p class="hire-description">Soy desarrollador junior y busco una oportunidad para crecer dentro de un equipo. Ya di mis primeros pasos con una pasantía y proyectos freelance; quiero seguir aprendiendo, aportar y construir mi camino profesional.</p>
+      <div class="hire-buttons">
+        <a id="hire-yes" href="https://wa.me/5492213501398" target="_blank" rel="noopener noreferrer">Sí</a>
+        <button id="hire-no" type="button" hidden>No</button>
+      </div>
+      <p id="hire-message" role="status" aria-live="polite"></p>
+    </section>
+    <div class="site-footer"><p>Andrés de los Santos <span>·</span> Argentina</p><a href="#inicio">Volver arriba ↑</a></div>
+  </footer>
   <nav class="bottom-nav" aria-label="Navegación principal">
     <a class="step-nav" id="previous-section" href="#inicio" aria-label="Sección anterior" hidden>↑</a>
     <a href="#inicio" aria-current="location"><span aria-hidden="true">⌂</span>Inicio</a>
     <a href="#musica"><span aria-hidden="true">♪</span>Música</a>
-    <a href="#desarrollo"><span aria-hidden="true">⌘</span>Dev</a>
     <a href="#tecnico"><span aria-hidden="true">⚒</span>Técnico</a>
+    <a href="#desarrollo"><span aria-hidden="true">⌘</span>Dev</a>
+    <a href="#sobre-mi"><span aria-hidden="true">☺</span>Sobre mí</a>
     <a class="step-nav" id="next-section" href="#musica" aria-label="Sección siguiente" hidden>↓</a>
   </nav>
 </body>
